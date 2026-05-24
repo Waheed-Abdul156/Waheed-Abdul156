@@ -1,5 +1,5 @@
 # 💫 About Me:
-Results-driven MERN Stack Developer with 1.5+ years of experience building scalable full-stack web appli- cations using React.js, Node.js, Express.js, and MongoDB/MySQL. Specialized in creating responsive UIs, RESTful APIs, and enterprise-level solutions. Proven track record of optimizing database performance, imple- menting modern frontend frameworks, and delivering production-ready features in agile environments. AWS certified with expertise in deploying cloud-based applications and collaborating with cross-functional teams.
+Results-driven MERN Stack Developer with experience in building scalable full-stack web appli- cations using React.js, Node.js, Express.js, and MongoDB/MySQL. Specialized in creating responsive UIs, RESTful APIs, and enterprise-level solutions. Proven track record of optimizing database performance, imple- menting modern frontend frameworks, and delivering production-ready features in agile environments. AWS certified with expertise in deploying cloud-based applications and collaborating with cross-functional teams.
 
 
 ## 🌐 Socials:
